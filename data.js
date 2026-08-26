@@ -2524,4 +2524,56 @@ const MATERI = [
     deskripsi: "Analisis on-chain wallet collector bc1qnk4zh9qcnap2mycp56qjrgza3cc8ylrh8fecp0: 502 transaksi masuk, 594 BTC diterima dari ~500 wallet, 562 BTC sudah keluar, sisa 32 BTC. Pola menarik: transaksi hampir bersamaan, fee nyaris sama, wallet sweep otomatis. Blockchain itu transparan, tapi butuh detektif digital!",
   },
 
+
+  {
+    judul: "Arsitektur Panggung Realitas",
+    topik: "ekonomi",
+    jenis: "PDF",
+    kontributor: "Realino RL",
+    tanggal: "2026-08-26",
+    link: "https://drive.google.com/file/d/1Wp_s_stNdqPjKzzDNPAAvPAV1CNRoblD/view?usp=sharing",
+    thumbnail: "https://drive.google.com/thumbnail?id=1Wp_s_stNdqPjKzzDNPAAvPAV1CNRoblD&sz=w400",
+    deskripsi: "Membedah Ilusi Uang, Kekuasaan, dan Konstruksi Kepercayaan — dari Fiat hingga Bitcoin. Sebuah analisis mendalam tentang arsitektur sistem keuangan global dan bagaimana Bitcoin menawarkan alternatifnya.",
+  },
+
+
+
+  {
+    judul: "Senjata Baru Dolar AS",
+    topik: "ekonomi",
+    jenis: "PDF",
+    kontributor: "Realino RL",
+    tanggal: "2026-08-26",
+    link: "https://drive.google.com/file/d/1ko6as9KHG8DcLmnfsX7iXtBozYvPot2Y/view?usp=sharing",
+    thumbnail: "https://drive.google.com/thumbnail?id=1ko6as9KHG8DcLmnfsX7iXtBozYvPot2Y&sz=w400",
+    deskripsi: "Bagaimana Washington mengubah kripto menjadi mesin pendanaan utang global — analisis tentang Global Debt Funding Mechanism, Crypto-Fiat Interlock, dan Treasury Yield Capture di balik kebijakan kripto Amerika.",
+  },
+
+
+
+  {
+    judul: "Efek Domino Buyback US Treasury",
+    topik: "ekonomi",
+    jenis: "PDF",
+    kontributor: "Realino RL",
+    tanggal: "2026-08-26",
+    link: "https://drive.google.com/file/d/1reN4d0r_BjqCuEagj3Qpd3QoVOmQW8SR/view?usp=sharing",
+    thumbnail: "https://drive.google.com/thumbnail?id=1reN4d0r_BjqCuEagj3Qpd3QoVOmQW8SR&sz=w400",
+    deskripsi: "Mengurai transmisi likuiditas ke Bitcoin, Emas, dan Paradoks Rupiah di era baru manajemen agunan — analisis makro-struktural tentang dampak buyback US Treasury terhadap aset global. Update: Agustus 2026.",
+  },
+
+
+
+  {
+    judul: "Kalau Bitcoin Nggak Punya CEO, Terus Siapa Dong yang Pegang Kendali?",
+    topik: "bitcoinphilosophy",
+    jenis: "PDF",
+    kontributor: "Bitcoin SatoshiCat",
+    tanggal: "2026-08-26",
+    link: "https://drive.google.com/file/d/1iMO6GzZovJuEF9n5VDCK1oUr1LBzhkot/view?usp=sharing",
+    thumbnail: "https://drive.google.com/thumbnail?id=1iMO6GzZovJuEF9n5VDCK1oUr1LBzhkot&sz=w400",
+    deskripsi: "Anatomi Ilusi Tak Berpusat — kalau nggak ada yang ngatur, kenapa sistemnya nggak hancur lebur? Menyelam ke dalam desentralisasi Bitcoin yang sesungguhnya. Spoiler: jawabannya bakal bikin kamu merinding sekaligus tersenyum.",
+  },
+
+
 ];
