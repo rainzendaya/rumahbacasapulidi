@@ -2576,4 +2576,17 @@ const MATERI = [
   },
 
 
+
+  {
+    judul: "50 Fungsi Uang",
+    topik: "ekonomi",
+    jenis: "Blog",
+    kontributor: "Realino RL",
+    tanggal: "2026-08-31",
+    link: "https://www.grl-capital.com/fungsi-uang/",
+    thumbnail: "https://drive.google.com/thumbnail?id=1EH82izZ3jWr_p4Eb3bLW3yU7xNGQOcjb&sz=w400",
+    deskripsi: "Kerangka Surakarta Economics — 50 fungsi uang dalam 19 kategori, kerangka analitis lintas ekonomi, politik, sosial, perilaku, dan institusional. Disusun berurutan sebagai rujukan untuk memahami bagaimana uang bekerja dalam kehidupan modern. Kompilasi: Realino Nurza.",
+  },
+
+
 ];
